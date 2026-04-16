@@ -1,0 +1,20 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/69fc9950-ea71-4e7d-83de-9a4d810e1fad/b559eeb8-190d-4c9a-b0cf-194f5a36c661",
+  "projectIri": "9efae52a-e2b3-4f39-8ee1-4e19c9591210",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://datagov-cz.github.io/cache-slovniku/rdfs.ttl",
+    "label": {
+      "en": "rdfs"
+    }
+  },
+  "metadata": {
+    "creationDate": "2026-04-16T20:33:11.285Z",
+    "modificationDate": "2026-04-16T20:33:31.743Z"
+  },
+  "_version": 1,
+  "_exportVersion": 1,
+  "_exportedBy": "http://localhost:3100"
+}

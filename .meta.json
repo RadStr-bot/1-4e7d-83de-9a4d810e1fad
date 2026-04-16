@@ -1,0 +1,24 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/69fc9950-ea71-4e7d-83de-9a4d810e1fad",
+  "projectIri": "0ad800ac-45df-487c-a9cc-16a9957a13b9",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Data Specification Vocabulary (DSV)"
+    },
+    "description": {
+      "en": "This specification defines terms needed to describe application profiles,"
+    },
+    "importedFromUrl": "https://mff-uk.github.io/data-specification-vocabulary/dsv/",
+    "documentBaseUrl": "https://mff-uk.github.io/data-specification-vocabulary/dsv/"
+  },
+  "metadata": {
+    "creationDate": "2026-04-16T20:33:10.028Z",
+    "modificationDate": "2026-04-16T20:33:31.822Z"
+  },
+  "_version": 1,
+  "_exportVersion": 1,
+  "_exportedBy": "http://localhost:3100"
+}
